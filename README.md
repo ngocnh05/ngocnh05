@@ -1,29 +1,21 @@
-# 🐱 i wish i was a cat... meow meow
+### Hi there, I'm Nguyễn Thị Hồng Ngọc 👋
 
-### about meow
-Hi! I'm Ngoc... but sometimes, I wish I was a cat! 🐾
+🎓 **Final-year Student in Multimedia Technology (Faculty of IT)** @ Hanoi Open University (HOU)  
+💡 **Focus:** Web Development · Mobile (Android) · UI/UX · Aspiring **AI & Software Engineer**  
+🌐 **Portfolio / Web CV:** [ngocnh05.github.io](https://ngocnh05.github.io)
 
-- No school, no work, just *meow meow*
-- Professional napper 💤
-- Skilled in knocking things off tables and staring out windows thoughtfully
+---
 
-### what i (try to) do
-When I'm not dreaming of cat life, I'm a dreamer. Here's a bit about what I do (when I’m not pretending to be a cat):
+### 🛠️ Tech Stack
+- **Languages:** Java, Kotlin, TypeScript, JavaScript, Python, SQL
+- **Web:** Next.js, React, Tailwind CSS, HTML/CSS
+- **Mobile:** Android SDK, Jetpack Compose, SQLite
+- **Tools & Design:** Git/GitHub, Figma, Android Studio
 
-- 🔍 Interests: Learning new tech, coding and anything techy with a touch of *meowgic*
-- 🌱 Currently learning: Computer Science (I pretend it's catnip)
-- 💬 Ask me about: Cats, code, and cool projects (I'll try not to answer with *meow*)
+---
 
-### some cat-tastic skills
-- **Languages**: Python, C++, Java, JavaScript  
-- **Frameworks**: TensorFlow, PyTorch, scikit-learn, React, Next.js  
-- **Tools**: Jupyter Notebook, Pandas, NumPy, Matplotlib, Git 
-  
-### my stats... kinda like how many mice i've caught?
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ngocnh05)
-
-### connect with me(ow)
-- [Facebook](https://www.facebook.com/nguyen.hong.ngoc.836813)
-- [Instagram](https://www.instagram.com/#/)
-
-> 🌟 "If in doubt, take a catnap and come back stronger. Meow!"
+### 🚀 Featured Projects
+- **[HonuHome (`honu_home`)](https://github.com/ngocnh05/honu_home)** — Smart Boarding House Management System (Next.js, React, TypeScript, Tailwind CSS, Zod)
+- **[SpaceShooter (`android-space-shooter`)](https://github.com/ngocnh05/android-space-shooter)** — 2D Android Arcade Game (Java, Custom Canvas View, Bound Service, BroadcastReceiver, Notifications)
+- **[ContactManager (`android-contact-manager`)](https://github.com/ngocnh05/android-contact-manager)** — Local SQLite Contact App with `ExecutorService` multithreading
+- **[Android Practice Apps (`android-practice-apps`)](https://github.com/ngocnh05/android-practice-apps)** — Collection of Jetpack Compose & Android fundamentals
